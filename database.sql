@@ -172,7 +172,7 @@ INSERT INTO members (name, role, bio, kesan_pesan, photo, status, github_usernam
 ('Mong Ganteng', 'Back-End Developer',
  'Menangani integrasi API eksternal, cache file, dan validasi data di sisi server. Bekerja sebagai junior backend engineer sambil menyelesaikan masa studi.',
  'Integrasi GitHub API dan cache JSON lokal jadi bagian paling seru. Tetap semangat eksplorasi dan jangan takut debugging bareng.',
- 'mong.jpg', 'Bekerja', 'mongganteng', 'https://github.com/mongganteng', 'https://www.linkedin.com/in/mong-ganteng', 'mong@example.com', 3),
+ 'mong.jpg', 'Bekerja', 'mongganteng', 'https://github.com/Mong87', 'https://www.linkedin.com/in/raymond-tompeter-werang-3b317a30b/', 'raymondtompeter99@gmail.com', 3),
 ('Faiz Ganteng', 'QA & Dokumentasi',
  'Menguji setiap fitur sebelum demonstrasi dan menyusun dokumentasi teknis. Terbiasa mencatat bug dengan rapi agar mudah direproduksi anggota lain.',
  'Terima kasih sudah sabar menerima daftar temuan QA sebelum presentasi. Bangga melihat semua fitur berjalan mulus bersama-sama.',
