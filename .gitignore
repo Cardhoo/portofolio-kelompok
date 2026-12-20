@@ -1,0 +1,11 @@
+# Runtime cache & chat inquiries
+cache/*.json
+
+# Sensitive Discord webhook/settings
+config/discord_settings.json
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
